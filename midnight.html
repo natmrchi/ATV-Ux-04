@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENHYPEN Concept Switcher</title>
+    <link rel="stylesheet" href="./afternoon.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 id="titulo">Inocência da Mortalidade</h1>
+        <button id="modoBotao" onclick="mudarTema()">Transformação da Mordida</button>
+    </div>
+
+    <script>
+        function mudarTema() {
+            const body = document.body;
+            const titulo = document.getElementById('titulo');
+            const botao = document.getElementById('modoBotao');
+
+            body.classList.toggle('dark-mode');
+
+            if (body.classList.contains('dark-mode')) {
+                titulo.innerText = "Luxúria Vampírica";
+                botao.innerText = "Voltar à Vida passada";
+            } else {
+                titulo.innerText = "Inocência da mortalidade";
+                botao.innerText = "Transformação da Mordida";
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+:root {
+    /* Dilemma */
+    --bg-inocencia: #e0f2f7;      
+    --texto-inocencia: #1a3a5d;   
+    --botao-inocencia: #ffffff;
+    
+    /* Dark Blood  */
+    --bg-luxuria: #8b0000;       
+    --texto-luxuria: #ffffff;     
+    --botao-luxuria: #000000;     
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Arial', sans-serif;
+    transition: background-color 0.8s ease; 
+    background-color: var(--bg-inocencia);
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 3.5rem;
+    margin-bottom: 25px;
+    color: var(--texto-inocencia);
+    transition: color 0.8s ease;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+#modoBotao {
+    padding: 15px 40px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid currentColor;
+    border-radius: 8px;
+    background-color: var(--botao-inocencia);
+    color: var(--texto-inocencia);
+    transition: all 0.5s ease;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+/* mudar tema */
+
+body.dark-mode {
+    background-color: var(--bg-luxuria);
+}
+
+body.dark-mode h1 {
+    color: var(--texto-luxuria);
+}
+
+body.dark-mode #modoBotao {
+    background-color: var(--botao-luxuria);
+    color: var(--texto-luxuria);
+    border-color: #ff0000;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+}
